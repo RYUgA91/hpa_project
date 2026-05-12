@@ -1,0 +1,11 @@
++====================+===================+===================================================================================+
+| Launch Setup Clock | Launch Hold Clock | Pin                                                                               |
++====================+===================+===================================================================================+
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[0]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[1]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[2]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[3]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[5]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[6]/D  |
+| clk_fpga_0         | clk_fpga_0        | design_1_i/hpa_ip_0/inst/hpa_ip_slave_lite_v1_0_S00_AXI_inst/pot_avg_mv_reg[10]/D |
++--------------------+-------------------+-----------------------------------------------------------------------------------+

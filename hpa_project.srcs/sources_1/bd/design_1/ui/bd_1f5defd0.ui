@@ -1,0 +1,49 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-454,-126",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 4 -x 1450 -y 60 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 4 -x 1450 -y 80 -defaultsOSRD
+preplace port port-id_hc_trig -pg 1 -lvl 4 -x 1450 -y 590 -defaultsOSRD
+preplace port port-id_hc_echo -pg 1 -lvl 0 -x 0 -y 220 -defaultsOSRD
+preplace port port-id_vauxn14 -pg 1 -lvl 0 -x 0 -y 630 -defaultsOSRD
+preplace port port-id_vauxp14 -pg 1 -lvl 0 -x 0 -y 650 -defaultsOSRD
+preplace port port-id_mpu_scl -pg 1 -lvl 4 -x 1450 -y 670 -defaultsOSRD
+preplace port port-id_mpu_sda -pg 1 -lvl 4 -x 1450 -y 690 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 450 -y 110 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 2 -x 910 -y 760 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 450 -y 520 -defaultsOSRD
+preplace inst xadc_wiz_0 -pg 1 -lvl 2 -x 910 -y 520 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 1 -x 450 -y 290 -defaultsOSRD
+preplace inst hpa_ip_0 -pg 1 -lvl 3 -x 1250 -y 630 -defaultsOSRD
+preplace netloc Net 1 3 1 N 670
+preplace netloc Net1 1 3 1 N 690
+preplace netloc hc_echo_0_1 1 0 3 20J 0 NJ 0 1090J
+preplace netloc hpa_ip_0_hc_trig 1 3 1 1430 570n
+preplace netloc hpa_ip_0_xadc_daddr 1 1 3 740 860 NJ 860 1420
+preplace netloc hpa_ip_0_xadc_den 1 1 3 720 870 NJ 870 1410
+preplace netloc hpa_ip_0_xadc_di 1 1 3 660 880 NJ 880 1390
+preplace netloc hpa_ip_0_xadc_dwe 1 1 3 730 320 NJ 320 1400
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 250 220 670 850 1080
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 240 230 660
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 2 650 840 1090
+preplace netloc util_vector_logic_0_Res 1 1 1 690J 290n
+preplace netloc vauxn14_0_1 1 0 2 NJ 630 680J
+preplace netloc vauxp14_0_1 1 0 2 NJ 650 700J
+preplace netloc xadc_wiz_0_do_out 1 1 2 750 330 1080
+preplace netloc xadc_wiz_0_drdy_out 1 1 2 760 340 1060
+preplace netloc axi_smc_M00_AXI 1 2 1 1070 580n
+preplace netloc processing_system7_0_DDR 1 1 3 NJ 60 NJ 60 N
+preplace netloc processing_system7_0_FIXED_IO 1 1 3 NJ 80 NJ 80 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 710 120n
+levelinfo -pg 1 0 450 910 1250 1450
+pagesize -pg 1 -db -bbox -sgen -120 -480 1600 1120
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_ps7_cnt":"2"
+}
