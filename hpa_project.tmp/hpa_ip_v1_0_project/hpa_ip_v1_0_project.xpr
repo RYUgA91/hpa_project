@@ -7,7 +7,7 @@
 <Project Product="Vivado" Version="7" Minor="71" Path="c:/users/ryuga/hpa_project/hpa_project.tmp/hpa_ip_v1_0_project/hpa_ip_v1_0_project.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
-    <Option Name="Id" Val="2d0ad63e404c40fbbf254665217ee79e"/>
+    <Option Name="Id" Val="d9e6a6d37d8f48ff889da8b77b1b8876"/>
     <Option Name="Part" Val="xc7z020clg400-1"/>
     <Option Name="CompiledLibDir" Val="$PCACHEDIR/compile_simlib"/>
     <Option Name="CompiledLibDirXSim" Val=""/>
@@ -49,6 +49,7 @@
     <Option Name="DefaultLib" Val="xil_defaultlib"/>
     <Option Name="ProjectType" Val="Default"/>
     <Option Name="IPRepoPath" Val="$PPRDIR/../../../../../Users/ryuga/hpa_ip_1_0"/>
+    <Option Name="IPRepoPath" Val="$PPRDIR/../../../../../Users/ryuga/vivado-library"/>
     <Option Name="IPOutputRepo" Val="$PCACHEDIR/ip"/>
     <Option Name="IPDefaultOutputPath" Val="$PGENDIR/sources_1"/>
     <Option Name="IPCachePermission" Val="read"/>
@@ -154,7 +155,7 @@
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
         <Option Name="TopModule" Val="hpa_ip"/>
-        <Option Name="TopRTLFile" Val="$PPRDIR/../../../../../Users/ryuga/hpa_ip_1_0/hdl/i2c_master_byte.v"/>
+        <Option Name="TopRTLFile" Val="$PPRDIR/../../../../../Users/ryuga/hpa_ip_1_0/hdl/hpa_ip.v"/>
       </Config>
     </FileSet>
     <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">

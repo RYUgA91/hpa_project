@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Tue May 12 10:52:19 2026
+//Date        : Thu May 14 15:15:42 2026
 //Host        : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
 //Command     : generate_target design_1_wrapper.bd
 //Design      : design_1_wrapper
@@ -34,8 +34,13 @@ module design_1_wrapper
     FIXED_IO_ps_srstb,
     hc_echo,
     hc_trig,
+    hdmi_tx_clk_n,
+    hdmi_tx_clk_p,
+    hdmi_tx_n,
+    hdmi_tx_p,
     mpu_scl,
     mpu_sda,
+    sys_clock,
     vauxn14,
     vauxp14);
   inout [14:0]DDR_addr;
@@ -61,8 +66,13 @@ module design_1_wrapper
   inout FIXED_IO_ps_srstb;
   input hc_echo;
   output hc_trig;
+  output hdmi_tx_clk_n;
+  output hdmi_tx_clk_p;
+  output [2:0]hdmi_tx_n;
+  output [2:0]hdmi_tx_p;
   inout mpu_scl;
   inout mpu_sda;
+  input sys_clock;
   input vauxn14;
   input vauxp14;
 
@@ -89,8 +99,13 @@ module design_1_wrapper
   wire FIXED_IO_ps_srstb;
   wire hc_echo;
   wire hc_trig;
+  wire hdmi_tx_clk_n;
+  wire hdmi_tx_clk_p;
+  wire [2:0]hdmi_tx_n;
+  wire [2:0]hdmi_tx_p;
   wire mpu_scl;
   wire mpu_sda;
+  wire sys_clock;
   wire vauxn14;
   wire vauxp14;
 
@@ -118,8 +133,13 @@ module design_1_wrapper
         .FIXED_IO_ps_srstb(FIXED_IO_ps_srstb),
         .hc_echo(hc_echo),
         .hc_trig(hc_trig),
+        .hdmi_tx_clk_n(hdmi_tx_clk_n),
+        .hdmi_tx_clk_p(hdmi_tx_clk_p),
+        .hdmi_tx_n(hdmi_tx_n),
+        .hdmi_tx_p(hdmi_tx_p),
         .mpu_scl(mpu_scl),
         .mpu_sda(mpu_sda),
+        .sys_clock(sys_clock),
         .vauxn14(vauxn14),
         .vauxp14(vauxp14));
 endmodule

@@ -75,11 +75,16 @@ COMPONENT design_1
     FIXED_IO_ps_clk : INOUT STD_LOGIC;
     FIXED_IO_ps_porb : INOUT STD_LOGIC;
     hc_trig : OUT STD_LOGIC;
-    hc_echo : IN STD_LOGIC;
     vauxn14 : IN STD_LOGIC;
     vauxp14 : IN STD_LOGIC;
     mpu_scl : INOUT STD_LOGIC;
-    mpu_sda : INOUT STD_LOGIC
+    mpu_sda : INOUT STD_LOGIC;
+    sys_clock : IN STD_LOGIC;
+    hdmi_tx_clk_p : OUT STD_LOGIC;
+    hdmi_tx_clk_n : OUT STD_LOGIC;
+    hdmi_tx_p : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
+    hdmi_tx_n : OUT STD_LOGIC_VECTOR(2 DOWNTO 0);
+    hc_echo : IN STD_LOGIC
   );
 END COMPONENT;
 -- COMP_TAG_END ------  End cut for COMPONENT Declaration  ------
@@ -112,11 +117,16 @@ your_instance_name : design_1
     FIXED_IO_ps_clk => FIXED_IO_ps_clk,
     FIXED_IO_ps_porb => FIXED_IO_ps_porb,
     hc_trig => hc_trig,
-    hc_echo => hc_echo,
     vauxn14 => vauxn14,
     vauxp14 => vauxp14,
     mpu_scl => mpu_scl,
-    mpu_sda => mpu_sda
+    mpu_sda => mpu_sda,
+    sys_clock => sys_clock,
+    hdmi_tx_clk_p => hdmi_tx_clk_p,
+    hdmi_tx_clk_n => hdmi_tx_clk_n,
+    hdmi_tx_p => hdmi_tx_p,
+    hdmi_tx_n => hdmi_tx_n,
+    hc_echo => hc_echo
   );
 -- INST_TAG_END ------  End cut for INSTANTIATION Template  ------
 

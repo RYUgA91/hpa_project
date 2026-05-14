@@ -1,6 +1,194 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu May 14 15:15:32 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 33) to (Rev. 35)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu May 14 14:46:52 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 31) to (Rev. 33)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Thu May 14 13:13:32 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 27) to (Rev. 31)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_hpa_ip_0_1'. These changes may impact your design.
+
+
+-Upgrade has removed port 'hdmi_accel_x'
+
+-Upgrade has removed port 'hdmi_accel_y'
+
+-Upgrade has removed port 'hdmi_accel_z'
+
+-Upgrade has removed port 'hdmi_mpu_debug'
+
+-Upgrade has removed port 'hdmi_pot_mv'
+
+-Upgrade has removed port 'hdmi_pot_raw'
+
+-Upgrade has removed port 'hdmi_sample_count'
+
+-Upgrade has removed port 'hdmi_status'
+
+-Upgrade has removed port 'hdmi_ultrasonic_raw_mm'
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Wed May 13 14:17:20 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 20) to (Rev. 27)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue May 12 16:49:09 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 19) to (Rev. 20)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_hpa_ip_0_1'. These changes may impact your design.
+
+
+-Upgrade has added port 'hdmi_accel_x'
+
+-Upgrade has added port 'hdmi_accel_y'
+
+-Upgrade has added port 'hdmi_accel_z'
+
+-Upgrade has added port 'hdmi_mpu_debug'
+
+-Upgrade has added port 'hdmi_pitch_deg'
+
+-Upgrade has added port 'hdmi_pot_avg_mv'
+
+-Upgrade has added port 'hdmi_pot_mv'
+
+-Upgrade has added port 'hdmi_pot_raw'
+
+-Upgrade has added port 'hdmi_roll_deg'
+
+-Upgrade has added port 'hdmi_sample_count'
+
+-Upgrade has added port 'hdmi_status'
+
+-Upgrade has added port 'hdmi_ultrasonic_avg_mm'
+
+-Upgrade has added port 'hdmi_ultrasonic_raw_mm'
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Tue May 12 16:39:15 2026
+| Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z020clg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_hpa_ip_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_hpa_ip_0_1 (xilinx.com:user:hpa_ip:1.0) from (Rev. 16) to (Rev. 19)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
 | Date         : Tue May 12 10:50:54 2026
 | Host         : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
 | Command      : upgrade_ip

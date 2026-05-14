@@ -75,7 +75,10 @@ set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property board_part_repo_paths {C:/Users/ryuga/AppData/Roaming/Xilinx/Vivado/2025.2/xhub/board_store/xilinx_board_store} [current_project]
 set_property board_part digilentinc.com:zybo-z7-20:part0:1.2 [current_project]
-set_property ip_repo_paths c:/Users/ryuga/hpa_ip_1_0 [current_project]
+set_property ip_repo_paths {
+  c:/Users/ryuga/hpa_ip_1_0
+  c:/Users/ryuga/vivado-library
+} [current_project]
 update_ip_catalog
 set_property ip_output_repo c:/Users/ryuga/hpa_project/hpa_project.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]

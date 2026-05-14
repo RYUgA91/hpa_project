@@ -98,15 +98,25 @@ module design_1_sv (
   (* X_INTERFACE_IGNORE = "true" *)
   output wire hc_trig,
   (* X_INTERFACE_IGNORE = "true" *)
-  input wire hc_echo,
-  (* X_INTERFACE_IGNORE = "true" *)
   input wire vauxn14,
   (* X_INTERFACE_IGNORE = "true" *)
   input wire vauxp14,
   (* X_INTERFACE_IGNORE = "true" *)
   inout wire mpu_scl,
   (* X_INTERFACE_IGNORE = "true" *)
-  inout wire mpu_sda
+  inout wire mpu_sda,
+  (* X_INTERFACE_IGNORE = "true" *)
+  input wire sys_clock,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire hdmi_tx_clk_p,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire hdmi_tx_clk_n,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire [2:0] hdmi_tx_p,
+  (* X_INTERFACE_IGNORE = "true" *)
+  output wire [2:0] hdmi_tx_n,
+  (* X_INTERFACE_IGNORE = "true" *)
+  input wire hc_echo
 );
 
   design_1 inst (
@@ -132,11 +142,16 @@ module design_1_sv (
     .FIXED_IO_ps_clk(FIXED_IO_ps_clk),
     .FIXED_IO_ps_porb(FIXED_IO_ps_porb),
     .hc_trig(hc_trig),
-    .hc_echo(hc_echo),
     .vauxn14(vauxn14),
     .vauxp14(vauxp14),
     .mpu_scl(mpu_scl),
-    .mpu_sda(mpu_sda)
+    .mpu_sda(mpu_sda),
+    .sys_clock(sys_clock),
+    .hdmi_tx_clk_p(hdmi_tx_clk_p),
+    .hdmi_tx_clk_n(hdmi_tx_clk_n),
+    .hdmi_tx_p(hdmi_tx_p),
+    .hdmi_tx_n(hdmi_tx_n),
+    .hc_echo(hc_echo)
   );
 
 endmodule

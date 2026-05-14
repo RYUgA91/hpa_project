@@ -2,7 +2,7 @@
 //Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-//Date        : Tue May 12 10:52:19 2026
+//Date        : Thu May 14 15:15:42 2026
 //Host        : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=6,numReposBlks=6,numNonXlnxBlks=0,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=2,da_ps7_cnt=2,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=12,numReposBlks=12,numNonXlnxBlks=1,numHierBlks=0,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=0,numHdlrefBlks=1,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=2,da_board_cnt=5,da_ps7_cnt=2,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
 module design_1
    (DDR_addr,
     DDR_ba,
@@ -35,8 +35,13 @@ module design_1
     FIXED_IO_ps_srstb,
     hc_echo,
     hc_trig,
+    hdmi_tx_clk_n,
+    hdmi_tx_clk_p,
+    hdmi_tx_n,
+    hdmi_tx_p,
     mpu_scl,
     mpu_sda,
+    sys_clock,
     vauxn14,
     vauxp14);
   (* X_INTERFACE_INFO = "xilinx.com:interface:ddrx:1.0 DDR ADDR" *) (* X_INTERFACE_MODE = "Master" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME DDR, AXI_ARBITRATION_SCHEME TDM, BURST_LENGTH 8, CAN_DEBUG false, CAS_LATENCY 11, CAS_WRITE_LATENCY 11, CS_ENABLED true, DATA_MASK_ENABLED true, DATA_WIDTH 8, MEMORY_TYPE COMPONENTS, MEM_ADDR_MAP ROW_COLUMN_BANK, SLOT Single, TIMEPERIOD_PS 1250" *) inout [14:0]DDR_addr;
@@ -62,8 +67,13 @@ module design_1
   (* X_INTERFACE_INFO = "xilinx.com:display_processing_system7:fixedio:1.0 FIXED_IO PS_SRSTB" *) inout FIXED_IO_ps_srstb;
   input hc_echo;
   output hc_trig;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.HDMI_TX_CLK_N CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.HDMI_TX_CLK_N, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output hdmi_tx_clk_n;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.HDMI_TX_CLK_P CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.HDMI_TX_CLK_P, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) output hdmi_tx_clk_p;
+  output [2:0]hdmi_tx_n;
+  output [2:0]hdmi_tx_p;
   inout mpu_scl;
   inout mpu_sda;
+  (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 CLK.SYS_CLOCK CLK" *) (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME CLK.SYS_CLOCK, CLK_DOMAIN design_1_sys_clock, FREQ_HZ 125000000, FREQ_TOLERANCE_HZ 0, INSERT_VIP 0, PHASE 0.0" *) input sys_clock;
   input vauxn14;
   input vauxp14;
 
@@ -107,14 +117,30 @@ module design_1
   wire axi_smc_M00_AXI_WREADY;
   wire [3:0]axi_smc_M00_AXI_WSTRB;
   wire axi_smc_M00_AXI_WVALID;
+  wire clk_wiz_0_clk_out1;
+  wire clk_wiz_0_clk_out2;
+  wire clk_wiz_0_locked;
   wire hc_echo;
   wire hc_trig;
+  wire [23:0]hdmi_sensor_text_dis_0_vid_pData;
+  wire hdmi_sensor_text_dis_0_vid_pHSync;
+  wire hdmi_sensor_text_dis_0_vid_pVDE;
+  wire hdmi_sensor_text_dis_0_vid_pVSync;
+  wire hdmi_tx_clk_n;
+  wire hdmi_tx_clk_p;
+  wire [2:0]hdmi_tx_n;
+  wire [2:0]hdmi_tx_p;
+  wire [31:0]hpa_ip_0_hdmi_pitch_deg;
+  wire [31:0]hpa_ip_0_hdmi_pot_avg_mv;
+  wire [31:0]hpa_ip_0_hdmi_roll_deg;
+  wire [31:0]hpa_ip_0_hdmi_ultrasonic_avg_mm;
   wire [6:0]hpa_ip_0_xadc_daddr;
   wire hpa_ip_0_xadc_den;
   wire [15:0]hpa_ip_0_xadc_di;
   wire hpa_ip_0_xadc_dwe;
   wire mpu_scl;
   wire mpu_sda;
+  wire [0:0]proc_sys_reset_0_peripheral_aresetn;
   wire processing_system7_0_FCLK_CLK0;
   wire processing_system7_0_FCLK_RESET0_N;
   wire [31:0]processing_system7_0_M_AXI_GP0_ARADDR;
@@ -156,11 +182,14 @@ module design_1
   wire [3:0]processing_system7_0_M_AXI_GP0_WSTRB;
   wire processing_system7_0_M_AXI_GP0_WVALID;
   wire [0:0]rst_ps7_0_100M_peripheral_aresetn;
+  wire sys_clock;
   wire [0:0]util_vector_logic_0_Res;
   wire vauxn14;
   wire vauxp14;
   wire [15:0]xadc_wiz_0_do_out;
   wire xadc_wiz_0_drdy_out;
+  wire [0:0]xlconstant_2_dout;
+  wire [0:0]xlconstant_3_dout;
 
   design_1_axi_smc_0 axi_smc
        (.M00_AXI_araddr(axi_smc_M00_AXI_ARADDR),
@@ -222,9 +251,30 @@ module design_1
         .S00_AXI_wvalid(processing_system7_0_M_AXI_GP0_WVALID),
         .aclk(processing_system7_0_FCLK_CLK0),
         .aresetn(rst_ps7_0_100M_peripheral_aresetn));
+  design_1_clk_wiz_0_0 clk_wiz_0
+       (.clk_in1(sys_clock),
+        .clk_out1(clk_wiz_0_clk_out1),
+        .clk_out2(clk_wiz_0_clk_out2),
+        .locked(clk_wiz_0_locked),
+        .reset(xlconstant_2_dout));
+  design_1_hdmi_sensor_text_dis_0_0 hdmi_sensor_text_dis_0
+       (.pitch_deg(hpa_ip_0_hdmi_pitch_deg),
+        .pix_clk(clk_wiz_0_clk_out1),
+        .pot_avg_mv(hpa_ip_0_hdmi_pot_avg_mv),
+        .resetn(proc_sys_reset_0_peripheral_aresetn),
+        .roll_deg(hpa_ip_0_hdmi_roll_deg),
+        .ultrasonic_avg_mm(hpa_ip_0_hdmi_ultrasonic_avg_mm),
+        .vid_pData(hdmi_sensor_text_dis_0_vid_pData),
+        .vid_pHSync(hdmi_sensor_text_dis_0_vid_pHSync),
+        .vid_pVDE(hdmi_sensor_text_dis_0_vid_pVDE),
+        .vid_pVSync(hdmi_sensor_text_dis_0_vid_pVSync));
   design_1_hpa_ip_0_1 hpa_ip_0
        (.hc_echo(hc_echo),
         .hc_trig(hc_trig),
+        .hdmi_pitch_deg(hpa_ip_0_hdmi_pitch_deg),
+        .hdmi_pot_avg_mv(hpa_ip_0_hdmi_pot_avg_mv),
+        .hdmi_roll_deg(hpa_ip_0_hdmi_roll_deg),
+        .hdmi_ultrasonic_avg_mm(hpa_ip_0_hdmi_ultrasonic_avg_mm),
         .mpu_scl(mpu_scl),
         .mpu_sda(mpu_sda),
         .s00_axi_aclk(processing_system7_0_FCLK_CLK0),
@@ -254,6 +304,13 @@ module design_1
         .xadc_do(xadc_wiz_0_do_out),
         .xadc_drdy(xadc_wiz_0_drdy_out),
         .xadc_dwe(hpa_ip_0_xadc_dwe));
+  design_1_proc_sys_reset_0_0 proc_sys_reset_0
+       (.aux_reset_in(xlconstant_3_dout),
+        .dcm_locked(clk_wiz_0_locked),
+        .ext_reset_in(processing_system7_0_FCLK_RESET0_N),
+        .mb_debug_sys_rst(xlconstant_2_dout),
+        .peripheral_aresetn(proc_sys_reset_0_peripheral_aresetn),
+        .slowest_sync_clk(clk_wiz_0_clk_out1));
   design_1_processing_system7_0_1 processing_system7_0
        (.DDR_Addr(DDR_addr),
         .DDR_BankAddr(DDR_ba),
@@ -318,6 +375,18 @@ module design_1
         .PS_PORB(FIXED_IO_ps_porb),
         .PS_SRSTB(FIXED_IO_ps_srstb),
         .USB0_VBUS_PWRFAULT(1'b0));
+  design_1_rgb2dvi_0_0 rgb2dvi_0
+       (.PixelClk(clk_wiz_0_clk_out1),
+        .SerialClk(clk_wiz_0_clk_out2),
+        .TMDS_Clk_n(hdmi_tx_clk_n),
+        .TMDS_Clk_p(hdmi_tx_clk_p),
+        .TMDS_Data_n(hdmi_tx_n),
+        .TMDS_Data_p(hdmi_tx_p),
+        .aRst(1'b0),
+        .vid_pData(hdmi_sensor_text_dis_0_vid_pData),
+        .vid_pHSync(hdmi_sensor_text_dis_0_vid_pHSync),
+        .vid_pVDE(hdmi_sensor_text_dis_0_vid_pVDE),
+        .vid_pVSync(hdmi_sensor_text_dis_0_vid_pVSync));
   design_1_rst_ps7_0_100M_0 rst_ps7_0_100M
        (.aux_reset_in(1'b1),
         .dcm_locked(1'b1),
@@ -341,4 +410,8 @@ module design_1
         .vauxp14(vauxp14),
         .vn_in(1'b0),
         .vp_in(1'b0));
+  design_1_xlconstant_2_0 xlconstant_2
+       (.dout(xlconstant_2_dout));
+  design_1_xlconstant_3_0 xlconstant_3
+       (.dout(xlconstant_3_dout));
 endmodule

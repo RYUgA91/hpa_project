@@ -48,11 +48,11 @@
 
 
 // IP VLNV: xilinx.com:user:hpa_ip:1.0
-// IP Revision: 16
+// IP Revision: 35
 
 (* X_CORE_INFO = "hpa_ip,Vivado 2025.2" *)
 (* CHECK_LICENSE_TYPE = "design_1_hpa_ip_0_1,hpa_ip,{}" *)
-(* CORE_GENERATION_INFO = "design_1_hpa_ip_0_1,hpa_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=hpa_ip,x_ipVersion=1.0,x_ipCoreRevision=16,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=6}" *)
+(* CORE_GENERATION_INFO = "design_1_hpa_ip_0_1,hpa_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=hpa_ip,x_ipVersion=1.0,x_ipCoreRevision=35,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=6}" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_hpa_ip_0_1 (
   hc_trig,
@@ -65,6 +65,10 @@ module design_1_hpa_ip_0_1 (
   xadc_drdy,
   mpu_scl,
   mpu_sda,
+  hdmi_ultrasonic_avg_mm,
+  hdmi_pot_avg_mv,
+  hdmi_roll_deg,
+  hdmi_pitch_deg,
   s00_axi_aclk,
   s00_axi_aresetn,
   s00_axi_awaddr,
@@ -98,6 +102,10 @@ input wire [15 : 0] xadc_do;
 input wire xadc_drdy;
 inout wire mpu_scl;
 inout wire mpu_sda;
+output wire [31 : 0] hdmi_ultrasonic_avg_mm;
+output wire [31 : 0] hdmi_pot_avg_mv;
+output wire [31 : 0] hdmi_roll_deg;
+output wire [31 : 0] hdmi_pitch_deg;
 (* X_INTERFACE_INFO = "xilinx.com:signal:clock:1.0 S00_AXI_CLK CLK" *)
 (* X_INTERFACE_MODE = "slave" *)
 (* X_INTERFACE_PARAMETER = "XIL_INTERFACENAME S00_AXI_CLK, ASSOCIATED_BUSIF S00_AXI, ASSOCIATED_RESET s00_axi_aresetn, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN design_1_processing_system7_0_1_FCLK_CLK0, INSERT_VIP 0" *)
@@ -162,6 +170,10 @@ input wire s00_axi_rready;
     .xadc_drdy(xadc_drdy),
     .mpu_scl(mpu_scl),
     .mpu_sda(mpu_sda),
+    .hdmi_ultrasonic_avg_mm(hdmi_ultrasonic_avg_mm),
+    .hdmi_pot_avg_mv(hdmi_pot_avg_mv),
+    .hdmi_roll_deg(hdmi_roll_deg),
+    .hdmi_pitch_deg(hdmi_pitch_deg),
     .s00_axi_aclk(s00_axi_aclk),
     .s00_axi_aresetn(s00_axi_aresetn),
     .s00_axi_awaddr(s00_axi_awaddr),

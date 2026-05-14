@@ -119,7 +119,10 @@ OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
   set_property webtalk.parent_dir C:/Users/ryuga/hpa_project/hpa_project.cache/wt [current_project]
   set_property parent.project_path C:/Users/ryuga/hpa_project/hpa_project.xpr [current_project]
-  set_property ip_repo_paths C:/Users/ryuga/hpa_ip_1_0 [current_project]
+  set_property ip_repo_paths {
+  C:/Users/ryuga/hpa_ip_1_0
+  C:/Users/ryuga/vivado-library
+} [current_project]
   update_ip_catalog
   set_property ip_output_repo C:/Users/ryuga/hpa_project/hpa_project.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
@@ -133,6 +136,7 @@ OPTRACE "add files" START { }
   set_param project.isImplRun false
 OPTRACE "read constraints: implementation" START { }
   read_xdc C:/Users/ryuga/hpa_project/hpa_project.srcs/constrs_1/new/pins.xdc
+  read_xdc C:/Users/ryuga/hpa_project/hpa_project.srcs/constrs_1/new/hdmi_tx.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

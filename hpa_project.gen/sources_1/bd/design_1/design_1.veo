@@ -76,11 +76,16 @@ design_1 your_instance_name (
   .FIXED_IO_ps_clk(FIXED_IO_ps_clk), // inout wire FIXED_IO_ps_clk
   .FIXED_IO_ps_porb(FIXED_IO_ps_porb), // inout wire FIXED_IO_ps_porb
   .hc_trig(hc_trig), // output wire hc_trig
-  .hc_echo(hc_echo), // input wire hc_echo
   .vauxn14(vauxn14), // input wire vauxn14
   .vauxp14(vauxp14), // input wire vauxp14
   .mpu_scl(mpu_scl), // inout wire mpu_scl
-  .mpu_sda(mpu_sda) // inout wire mpu_sda
+  .mpu_sda(mpu_sda), // inout wire mpu_sda
+  .sys_clock(sys_clock), // input wire sys_clock
+  .hdmi_tx_clk_p(hdmi_tx_clk_p), // output wire hdmi_tx_clk_p
+  .hdmi_tx_clk_n(hdmi_tx_clk_n), // output wire hdmi_tx_clk_n
+  .hdmi_tx_p(hdmi_tx_p), // output wire [2:0] hdmi_tx_p
+  .hdmi_tx_n(hdmi_tx_n), // output wire [2:0] hdmi_tx_n
+  .hc_echo(hc_echo) // input wire hc_echo
 );
 // INST_TAG_END ------  End cut for INSTANTIATION Template  ------
 

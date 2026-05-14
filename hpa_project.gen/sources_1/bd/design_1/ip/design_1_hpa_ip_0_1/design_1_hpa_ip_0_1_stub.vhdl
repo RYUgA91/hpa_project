@@ -2,7 +2,7 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Tue May 12 10:53:04 2026
+-- Date        : Thu May 14 15:16:27 2026
 -- Host        : DESKTOP-T1I3835 running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode synth_stub
 --               c:/Users/ryuga/hpa_project/hpa_project.gen/sources_1/bd/design_1/ip/design_1_hpa_ip_0_1/design_1_hpa_ip_0_1_stub.vhdl
@@ -25,6 +25,10 @@ entity design_1_hpa_ip_0_1 is
     xadc_drdy : in STD_LOGIC;
     mpu_scl : inout STD_LOGIC;
     mpu_sda : inout STD_LOGIC;
+    hdmi_ultrasonic_avg_mm : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    hdmi_pot_avg_mv : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    hdmi_roll_deg : out STD_LOGIC_VECTOR ( 31 downto 0 );
+    hdmi_pitch_deg : out STD_LOGIC_VECTOR ( 31 downto 0 );
     s00_axi_aclk : in STD_LOGIC;
     s00_axi_aresetn : in STD_LOGIC;
     s00_axi_awaddr : in STD_LOGIC_VECTOR ( 5 downto 0 );
@@ -51,7 +55,7 @@ entity design_1_hpa_ip_0_1 is
   attribute CHECK_LICENSE_TYPE : string;
   attribute CHECK_LICENSE_TYPE of design_1_hpa_ip_0_1 : entity is "design_1_hpa_ip_0_1,hpa_ip,{}";
   attribute CORE_GENERATION_INFO : string;
-  attribute CORE_GENERATION_INFO of design_1_hpa_ip_0_1 : entity is "design_1_hpa_ip_0_1,hpa_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=hpa_ip,x_ipVersion=1.0,x_ipCoreRevision=16,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=6}";
+  attribute CORE_GENERATION_INFO of design_1_hpa_ip_0_1 : entity is "design_1_hpa_ip_0_1,hpa_ip,{x_ipProduct=Vivado 2025.2,x_ipVendor=xilinx.com,x_ipLibrary=user,x_ipName=hpa_ip,x_ipVersion=1.0,x_ipCoreRevision=35,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED,C_S00_AXI_DATA_WIDTH=32,C_S00_AXI_ADDR_WIDTH=6}";
   attribute DowngradeIPIdentifiedWarnings : string;
   attribute DowngradeIPIdentifiedWarnings of design_1_hpa_ip_0_1 : entity is "yes";
 end design_1_hpa_ip_0_1;
@@ -60,7 +64,7 @@ architecture stub of design_1_hpa_ip_0_1 is
   attribute syn_black_box : boolean;
   attribute black_box_pad_pin : string;
   attribute syn_black_box of stub : architecture is true;
-  attribute black_box_pad_pin of stub : architecture is "hc_trig,hc_echo,xadc_daddr[6:0],xadc_den,xadc_di[15:0],xadc_dwe,xadc_do[15:0],xadc_drdy,mpu_scl,mpu_sda,s00_axi_aclk,s00_axi_aresetn,s00_axi_awaddr[5:0],s00_axi_awprot[2:0],s00_axi_awvalid,s00_axi_awready,s00_axi_wdata[31:0],s00_axi_wstrb[3:0],s00_axi_wvalid,s00_axi_wready,s00_axi_bresp[1:0],s00_axi_bvalid,s00_axi_bready,s00_axi_araddr[5:0],s00_axi_arprot[2:0],s00_axi_arvalid,s00_axi_arready,s00_axi_rdata[31:0],s00_axi_rresp[1:0],s00_axi_rvalid,s00_axi_rready";
+  attribute black_box_pad_pin of stub : architecture is "hc_trig,hc_echo,xadc_daddr[6:0],xadc_den,xadc_di[15:0],xadc_dwe,xadc_do[15:0],xadc_drdy,mpu_scl,mpu_sda,hdmi_ultrasonic_avg_mm[31:0],hdmi_pot_avg_mv[31:0],hdmi_roll_deg[31:0],hdmi_pitch_deg[31:0],s00_axi_aclk,s00_axi_aresetn,s00_axi_awaddr[5:0],s00_axi_awprot[2:0],s00_axi_awvalid,s00_axi_awready,s00_axi_wdata[31:0],s00_axi_wstrb[3:0],s00_axi_wvalid,s00_axi_wready,s00_axi_bresp[1:0],s00_axi_bvalid,s00_axi_bready,s00_axi_araddr[5:0],s00_axi_arprot[2:0],s00_axi_arvalid,s00_axi_arready,s00_axi_rdata[31:0],s00_axi_rresp[1:0],s00_axi_rvalid,s00_axi_rready";
   attribute X_INTERFACE_INFO : string;
   attribute X_INTERFACE_INFO of s00_axi_aclk : signal is "xilinx.com:signal:clock:1.0 S00_AXI_CLK CLK";
   attribute X_INTERFACE_MODE : string;
